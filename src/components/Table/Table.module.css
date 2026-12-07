@@ -1,0 +1,7 @@
+.wrap { overflow-x: auto; }
+.table { width: 100%; border-collapse: collapse; font-size: 14px; }
+.table th { text-align: left; color: var(--brand-navy); font-size: 12px; text-transform: uppercase; letter-spacing: 0.04em; border-bottom: 2px solid var(--brand-navy); }
+.table th, .table td { padding: var(--space-3); white-space: nowrap; }
+.table td { border-bottom: 1px solid var(--border); }
+.table tbody tr:hover { background: var(--surface); }
+.table .right { text-align: right; font-variant-numeric: tabular-nums; }

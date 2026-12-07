@@ -1,0 +1,10 @@
+.button { border: 1px solid transparent; border-radius: var(--radius); font-weight: 600; cursor: pointer; }
+.button:hover:not(:disabled) { filter: brightness(1.12); }
+.button:disabled { opacity: 0.45; cursor: not-allowed; }
+.md { padding: var(--space-2) var(--space-4); }
+.sm { padding: var(--space-1) var(--space-3); font-size: 13px; }
+.primary { background: var(--brand-navy); color: #fff; }
+.secondary { background: var(--bg); color: var(--brand-navy); border-color: var(--brand-navy); }
+.secondary:hover:not(:disabled) { background: var(--navy-tint); }
+.success { background: var(--brand-lime); color: #14240a; }
+.danger { background: var(--brand-red); color: #fff; }

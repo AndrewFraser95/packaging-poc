@@ -1,0 +1,15 @@
+@import './tokens.css';
+
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 15px/1.5 var(--font); }
+h1, h2, h3 { color: var(--brand-navy); line-height: 1.25; margin: 0 0 var(--space-3); }
+h1 { font-size: 28px; }
+h2 { font-size: 20px; }
+h3 { font-size: 16px; }
+button, input, select { font: inherit; }
+a { color: var(--brand-navy); }
+:focus-visible { outline: 2px solid var(--brand-navy); outline-offset: 2px; }
+.row { display: flex; flex-wrap: wrap; gap: var(--space-3); align-items: center; }
+.stack { display: flex; flex-direction: column; gap: var(--space-5); }
+.grid { display: grid; gap: var(--space-4); grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
+.muted { color: var(--text-muted); }

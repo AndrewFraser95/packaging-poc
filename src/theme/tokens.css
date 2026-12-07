@@ -1,0 +1,35 @@
+:root {
+  /* Brand: placeholders, swap here when real codes arrive */
+  --brand-red: #d7262e;
+  --brand-navy: #14285a;
+  --brand-lime: #7ac70c;
+  --brand-gradient: linear-gradient(90deg, var(--brand-red), var(--brand-navy) 50%, var(--brand-lime));
+
+  --lime-text: #3f6b00;
+  --red-tint: #fdecec;
+  --lime-tint: #eef8df;
+  --navy-tint: #eaeef7;
+  --amber-text: #8a5300;
+  --amber-tint: #fff3da;
+
+  --bg: #ffffff;
+  --surface: #f7f8fa;
+  --border: #e2e5ec;
+  --text: #1f2430;
+  --text-muted: #5f6675;
+
+  --cardboard: #d6ac75;
+  --cardboard-dark: #b98c55;
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+
+  --radius: 8px;
+  --shadow: 0 1px 3px rgb(20 40 90 / 0.1);
+  --font: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+}

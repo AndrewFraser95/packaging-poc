@@ -1,0 +1,5 @@
+.tile { border: 1px solid var(--border); border-radius: var(--radius); padding: var(--space-4) var(--space-5); box-shadow: var(--shadow); }
+.label { color: var(--text-muted); font-size: 13px; }
+.value { color: var(--brand-navy); font-size: 28px; font-weight: 700; }
+.good { color: var(--lime-text); font-size: 13px; }
+.bad { color: var(--brand-red); font-size: 13px; }

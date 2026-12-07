@@ -1,0 +1,12 @@
+.figure { margin: 0; min-width: 0; }
+.figure figcaption { color: var(--brand-navy); font-weight: 600; margin-bottom: var(--space-2); }
+.plot { position: relative; }
+.plot svg { display: block; width: 100%; height: auto; font-size: 11px; fill: var(--text-muted); }
+.grid { stroke: var(--border); stroke-width: 1; }
+.bar { fill: var(--brand-navy); }
+.line { fill: none; stroke: var(--brand-navy); stroke-width: 2; stroke-linejoin: round; }
+.dot { fill: var(--brand-navy); stroke: var(--bg); stroke-width: 2; }
+.tooltip { position: absolute; transform: translate(-50%, calc(-100% - 8px)); pointer-events: none; white-space: nowrap; background: var(--bg); border: 1px solid var(--border); border-radius: var(--radius); box-shadow: var(--shadow); padding: var(--space-1) var(--space-2); font-size: 12px; }
+.details { font-size: 12px; color: var(--text-muted); }
+.details th { text-align: left; font-weight: 400; padding-right: var(--space-4); }
+.details td { text-align: right; }

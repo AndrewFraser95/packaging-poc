@@ -1,0 +1,9 @@
+.layout { display: grid; grid-template-columns: 230px minmax(0, 1fr); height: 100vh; }
+.nav { min-height: 0; }
+.content { overflow-y: auto; padding: var(--space-6); }
+
+@media (max-width: 700px) {
+  .layout { grid-template-columns: minmax(0, 1fr); grid-template-rows: 220px minmax(0, 1fr); }
+  .nav > nav { width: 100%; border-right: 0; border-bottom: 1px solid var(--border); }
+  .content { padding: var(--space-4); }
+}

@@ -1,0 +1,4 @@
+.header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: var(--space-4); margin-bottom: var(--space-5); }
+.header p { margin: var(--space-2) 0 0; }
+.title { margin: 0; }
+.title::after { content: ''; display: block; width: 72px; height: 4px; margin-top: var(--space-2); border-radius: 2px; background: var(--brand-gradient); }

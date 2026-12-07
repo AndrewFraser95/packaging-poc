@@ -1,0 +1,8 @@
+.steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: var(--space-2); list-style: none; margin: 0 0 var(--space-5); padding: 0; }
+.steps li { border-top: 4px solid var(--border); padding-top: var(--space-2); font-size: 13px; color: var(--text-muted); }
+.steps li.done { border-top-color: var(--brand-lime); color: var(--brand-navy); }
+.steps li[aria-current] { font-weight: 700; }
+.details { margin: 0; }
+.details div { display: flex; justify-content: space-between; gap: var(--space-3); padding: var(--space-1) 0; }
+.details dt { color: var(--text-muted); }
+.details dd { margin: 0; text-align: right; overflow-wrap: anywhere; }

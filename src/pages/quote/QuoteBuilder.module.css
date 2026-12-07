@@ -1,0 +1,7 @@
+.layout { display: flex; flex-wrap: wrap; align-items: flex-start; gap: var(--space-5); }
+.fields { flex: 2 1 420px; min-width: 0; }
+.summary { flex: 1 1 260px; position: sticky; top: 0; }
+.breakdown div { display: flex; justify-content: space-between; gap: var(--space-3); padding: var(--space-1) 0; }
+.breakdown dt { color: var(--text-muted); }
+.breakdown dd { margin: 0; font-variant-numeric: tabular-nums; }
+.alert { color: var(--brand-red); font-size: 13px; }

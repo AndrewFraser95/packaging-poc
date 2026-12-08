@@ -2,8 +2,8 @@
 import { useEffect, useState } from 'react'
 import { seedOrders, stages, type Order, type Stage } from './orders'
 
-const KEY = 'packadmin.orderStages'
-const QUOTES_KEY = 'packadmin.quotes'
+const KEY = "flintAdmin.orderStages";
+const QUOTES_KEY = "flintAdmin.quotes";
 
 function savedStages(): Record<string, Stage> {
   try {
@@ -32,7 +32,7 @@ export function useOrders() {
   const [orders, setOrders] = useState<Order[] | null>(null)
 
   useEffect(() => {
-    const timer = setTimeout(() => setOrders(load()), 900)
+    const timer = setTimeout(() => setOrders(load()), 1500);
     return () => clearTimeout(timer)
   }, [])
 

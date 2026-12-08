@@ -1,0 +1,7 @@
+.ring { position: relative; width: 140px; height: 140px; flex: none; }
+.ring svg { width: 100%; height: 100%; fill: none; stroke-width: 10; }
+.track { stroke: var(--border); }
+.value { stroke: var(--brand-lime); stroke-linecap: round; transition: stroke-dasharray 1.2s ease-out; }
+.ring div { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; }
+.ring strong { font-size: 36px; line-height: 1; color: var(--brand-navy); }
+.ring span { font-size: 11px; color: var(--text-muted); }

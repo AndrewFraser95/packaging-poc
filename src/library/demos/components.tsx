@@ -5,6 +5,8 @@ import { BoxLoader } from '../../components/BoxLoader/BoxLoader'
 import { Button } from '../../components/Button/Button'
 import { Card } from '../../components/Card/Card'
 import { Chart } from '../../components/Chart/Chart'
+import { Drawer } from '../../components/Drawer/Drawer'
+import { ScoreRing } from '../../components/ScoreRing/ScoreRing'
 import { EmptyState } from '../../components/EmptyState/EmptyState'
 import { Input, Select } from '../../components/Field/Field'
 import { Modal } from '../../components/Modal/Modal'
@@ -150,6 +152,28 @@ export function BarLists() {
   return (
     <Card title="Top customers">
       <BarList format={money} items={[{ label: 'Placeholder Foods', value: 4980 }, { label: 'Example Bakery', value: 3515 }, { label: 'Mock Brewery', value: 3450 }]} />
+    </Card>
+  )
+}
+
+export function Drawers() {
+  const [open, setOpen] = useState(false)
+  return (
+    <Card>
+      <Button onClick={() => setOpen(true)}>Open drawer</Button>
+      <Drawer open={open} title="Original visit note" onClose={() => setOpen(false)}><p>Source text sits here.</p></Drawer>
+    </Card>
+  )
+}
+
+export function ScoreRings() {
+  const [value, setValue] = useState(68)
+  return (
+    <Card>
+      <div className="row">
+        <ScoreRing value={value} label="Relationship" />
+        <Button variant="secondary" onClick={() => setValue(value >= 90 ? 40 : value + 11)}>Change score</Button>
+      </div>
     </Card>
   )
 }

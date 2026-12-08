@@ -1,4 +1,5 @@
 import type { ComponentType } from 'react'
+import { AccountPage } from '../pages/account/AccountPage'
 import * as c from './demos/components'
 import * as f from './demos/foundations'
 import * as p from './demos/pages'
@@ -25,7 +26,10 @@ export const entries: Entry[] = [
   { group: 'Components', name: 'Empty state', slug: 'empty-state', Demo: c.EmptyStates },
   { group: 'Components', name: 'Charts', slug: 'charts', description: 'Single-series bar and line.', Demo: c.Charts },
   { group: 'Components', name: 'Bar list', slug: 'bar-list', description: 'Horizontal bars for named categories.', Demo: c.BarLists },
+  { group: 'Components', name: 'Drawer', slug: 'drawer', description: 'Side panel for source material.', Demo: c.Drawers },
+  { group: 'Components', name: 'Score ring', slug: 'score-ring', Demo: c.ScoreRings },
   { group: 'Page templates', name: 'Orders', slug: 'page-orders', Demo: p.OrdersPage },
   { group: 'Page templates', name: 'Quote builder', slug: 'page-quote', Demo: p.QuotePage },
   { group: 'Page templates', name: 'Metrics', slug: 'page-metrics', Demo: p.MetricsPage },
+  { group: 'Page templates', name: 'Account view', slug: 'page-account', Demo: AccountPage },
 ]
